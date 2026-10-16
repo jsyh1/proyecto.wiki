@@ -2,7 +2,7 @@
 
 ## 1. Objetivo
 
-Diseñar el modelo entidad-relación de la base de datos para una aplicación de gestión de parqueaderos desarrollada en Java, con arquitectura MVC e interfaz de escritorio JavaFX/FXML.
+Diseñar el modelo entidad-relación de la base de datos para una aplicación de gestión de parqueaderos desarrollada en Java Springboot, con arquitectura MVC e interfaz de escritorio JavaFX/FXML.
 
 El modelo define las entidades, sus atributos, las claves primarias y foráneas, las relaciones y las cardinalidades necesarias para almacenar la información de usuarios, vehículos, centros comerciales, tarifas, sesiones de parqueadero, accesos detectados por cámaras, beneficios QR, ahorro de horas y pagos.
 
